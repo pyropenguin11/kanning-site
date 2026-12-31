@@ -3,12 +3,15 @@ kanning.org
 
 SUMMARY
 
-Senior Software Engineer with 5+ years of experience building and modernizing software in workforce management, retail, and healthcare. I work with C#/.NET, SQL Server, and Azure, with a focus on cloud migrations, event-driven integrations, and CI/CD.
+Software Engineer with 5+ years of experience building and modernizing software in workforce management, retail, and healthcare. I work with C#/.NET, SQL Server, and Azure, with a focus on cloud migrations, event-driven integrations, and CI/CD.
 
 WORK EXPERIENCE
 
+C.H. Robinson | Eden Prairie, MN
+Software Engineer III | December 2026 – Present
+
 TempWorks Software | Bloomington, MN
-Senior Software Engineer | June 2026 – Present
+Senior Software Engineer | June 2026 – December 2026
 
 - Led the migration of TempWorks’ main client-facing website from on-premises Docker to Azure App Service, gradually shifting production traffic through Azure Front Door to validate capacity and limit customer exposure to issues.
 - Automated delivery of application settings to Azure App Configuration and secrets to Key Vault through an Azure DevOps YAML pipeline, keeping sensitive configuration out of source control.
