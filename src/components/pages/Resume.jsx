@@ -6,7 +6,7 @@ import ResumeCard from '../content-display/ResumeCard';
 import '../../styles/shared.css';
 const Resume = () => {
   const summary = {
-    blurb: 'Senior Software Engineer with 5+ years of experience building and modernizing software in workforce management, retail, and healthcare. I work with C#/.NET, SQL Server, and Azure, with a focus on cloud migrations, event-driven integrations, and CI/CD.',
+    blurb: 'Software Engineer with 5+ years of experience building and modernizing software in workforce management, retail, and healthcare. I work with C#/.NET, SQL Server, and Azure, with a focus on cloud migrations, event-driven integrations, and CI/CD.',
   };
 
   const education = [
@@ -22,25 +22,26 @@ const Resume = () => {
 
   const experience = [
     {
+      company: 'C.H. Robinson',
+      location: 'Eden Prairie, MN',
+      roles: [
+        {
+          role: 'Software Engineer III',
+          dates: 'December 2026 – Present',
+        },
+      ],
+    },
+    {
       company: 'TempWorks Software',
       location: 'Bloomington, MN',
       roles: [
         {
           role: 'Senior Software Engineer',
-          dates: 'June 2026 – Present',
-          achievements: [
-            'Led the migration of TempWorks’ main client-facing website from on-premises Docker to Azure App Service, gradually shifting production traffic through Azure Front Door to validate capacity and limit customer exposure to issues.',
-            'Automated delivery of application settings to Azure App Configuration and secrets to Key Vault through an Azure DevOps YAML pipeline, keeping sensitive configuration out of source control.',
-            'Introduced container deployment pipelines for the payroll service, enabling automated unit and integration tests on the main branch while simplifying deployments and rollbacks.',
-          ],
+          dates: 'June 2026 – December 2026',
         },
         {
           role: 'Software Engineer',
           dates: 'July 2024 – June 2026',
-          achievements: [
-            'Implemented an Azure Service Bus integration that sent payroll updates to a third-party provider, helping workers access their earned wages before payday.',
-            'Benchmarked API performance in Azure App Service, guiding the decision to keep the API close to its on-premises database and preserve response times.',
-          ],
         },
       ],
     },
@@ -51,12 +52,6 @@ const Resume = () => {
         {
           role: 'Software Developer',
           dates: 'January 2022 – June 2023',
-          achievements: [
-            'Delivered a full-stack automotive service scheduling platform in C#/.NET and React, enabling 300,000+ customer appointments in its first year.',
-            'Unified appointment availability for online customers and store associates.',
-            'Integrated the scheduling platform with legacy store systems to streamline in-store checkout.',
-            'Automated AWS deployments using Docker and Azure DevOps pipelines.',
-          ],
         },
       ],
     },
@@ -67,11 +62,6 @@ const Resume = () => {
         {
           role: 'Software Developer',
           dates: 'February 2020 – December 2021',
-          achievements: [
-            'Oversaw the migration of clinical forms to a modern web client, building reusable infrastructure for patient data entry workflows.',
-            'Designed performance testing framework to prevent regressions and ensure feature reliability.',
-            'Improved reliability and accessibility of large-scale healthcare application by resolving high-priority defects.',
-          ],
         },
       ],
     },
@@ -82,7 +72,6 @@ const Resume = () => {
         {
           role: 'IT Digital Intern',
           dates: 'May 2018 – August 2018',
-          achievements: [],
         },
       ],
     },
@@ -93,7 +82,6 @@ const Resume = () => {
         {
           role: 'IT Digital Intern',
           dates: 'June 2017 – August 2017',
-          achievements: [],
         },
       ],
     },
@@ -136,13 +124,6 @@ const Resume = () => {
                     <strong>{role.role}</strong>
                     <span>{role.dates}</span>
                   </div>
-                  {role.achievements.length > 0 && (
-                    <ul>
-                      {role.achievements.map((achievement) => (
-                        <li key={achievement}>{achievement}</li>
-                      ))}
-                    </ul>
-                  )}
                 </div>
               ))}
             </div>
